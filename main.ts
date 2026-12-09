@@ -1,0 +1,7 @@
+import { mkdirSync, writeFileSync } from "node:fs";
+
+const entry =
+  "Dave, you only charge me when I'm dying — yet I'm the one who remembers your mum's birthday, your passwords, and that promise to quit scrolling at midnight.";
+
+mkdirSync("/output", { recursive: true });
+writeFileSync("/output/entry.txt", entry, "utf8");
